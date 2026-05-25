@@ -20,7 +20,7 @@ This puts `wikiq` on your `$PATH` via `uv tool install --editable`.
 2. Export vault + (optionally) override defaults:
 
    ```bash
-   export WIKIQ_VAULT=~/Desktop/arvind/llmwiki
+   export WIKIQ_VAULT=~/llmwiki
    export WIKIQ_EMBED_BASE=http://localhost:1234/v1
    export WIKIQ_EMBED_MODEL=text-embedding-embeddinggemma-300m
    export WIKIQ_EMBED_DIM=768

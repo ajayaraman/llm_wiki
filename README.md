@@ -5,13 +5,13 @@ A Claude Code skill for building and maintaining a persistent, Obsidian-compatib
 ## What it is
 
 - **The skill** (`.claude/skills/llm-wiki/SKILL.md`) — the engine. Teaches Claude how to ingest sources, query the wiki, lint for issues, and file useful conversations back as wiki pages.
-- **The vault** (lives outside this repo, e.g. `~/Desktop/arvind/llmwiki/`) — your global knowledge base. A folder of markdown files with `raw/`, `wiki/`, `index.md`, `log.md`. Open it in Obsidian.
+- **The vault** (lives outside this repo, e.g. `~/llmwiki/`) — your global knowledge base. A folder of markdown files with `raw/`, `wiki/`, `index.md`, `log.md`. Open it in Obsidian.
 
 The skill is shared infrastructure; the vault is the content. One vault, many projects.
 
 ## Setup
 
-1. **Vault** — already scaffolded at `~/Desktop/arvind/llmwiki/`:
+1. **Vault** — already scaffolded at `~/llmwiki/`:
    ```
    raw/                  # drop sources here (articles, PDFs, images)
    wiki/                 # LLM-maintained pages
@@ -23,7 +23,7 @@ The skill is shared infrastructure; the vault is the content. One vault, many pr
 3. **Install the skill globally** so it's available in every project:
    ```bash
    mkdir -p ~/.claude/skills
-   ln -s ~/Desktop/arvind/coding/llmwiki/.claude/skills/llm-wiki ~/.claude/skills/llm-wiki
+   ln -s ~/llmwiki/.claude/skills/llm-wiki ~/.claude/skills/llm-wiki
    ```
    (Or copy instead of symlink if you prefer.)
 
@@ -32,10 +32,10 @@ The skill is shared infrastructure; the vault is the content. One vault, many pr
 In any project:
 
 ```bash
-claude --add-dir ~/Desktop/arvind/llmwiki
+claude --add-dir ~/llmwiki
 ```
 
-Or mid-session: `/add-dir ~/Desktop/arvind/llmwiki`.
+Or mid-session: `/add-dir ~/llmwiki`.
 
 Then just talk:
 
@@ -53,7 +53,7 @@ The skill auto-triggers when these phrases appear or when the vault is in the se
 
 - Enable **Graph view** to see the shape of your wiki.
 - Install **Dataview** plugin — pages have frontmatter ready for it (`type`, `sources`, `updated`).
-- Install **Web Clipper** browser extension; set its output folder to `~/Desktop/arvind/llmwiki/raw/`.
+- Install **Web Clipper** browser extension; set its output folder to `~/llmwiki/raw/`.
 - Set attachment folder to `raw/assets/` so images stay alongside their sources.
 
 ## Structure

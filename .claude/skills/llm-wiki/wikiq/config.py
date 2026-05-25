@@ -7,7 +7,7 @@ def vault() -> Path:
     if not v:
         raise SystemExit(
             "WIKIQ_VAULT is not set. Set it to your vault root, e.g.\n"
-            "  export WIKIQ_VAULT=~/Desktop/arvind/llmwiki\n"
+            "  export WIKIQ_VAULT=~/llmwiki\n"
             "or pass --vault to the command."
         )
     return Path(v).expanduser().resolve()
